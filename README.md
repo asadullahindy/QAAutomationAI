@@ -4,7 +4,7 @@ A quick start project for Java Selenium WebDriver automation testing with Maven,
 
 ## Prerequisites
 
-- Java 11 or higher
+- Java 20 or higher (project configured for Java 20)
 - Maven 3.6 or higher
 - Internet connection (for downloading dependencies and WebDriver binaries)
 
@@ -149,7 +149,7 @@ public class MyTest extends BaseTest {
 WebDriverManager should automatically handle driver downloads. If you encounter issues:
 - Ensure you have internet connectivity
 - Check your firewall settings
-- Verify Java version (11+)
+- Verify Java version (20+)
 
 ### Browser not found:
 - Ensure the browser is installed on your system
